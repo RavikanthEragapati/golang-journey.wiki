@@ -1,0 +1,3 @@
+We have Java, Python, C++ and an another 100 programming language available in this universe that we live in today - so what was the need for these 3 (Robert Griesemer, Rob Pike, Ken Thompson) to build a brand new programming language from scratch?
+
+All these 100's of programming languages are conceived before the new world era of computers even seen light of the day. We now have multicore processors, networked systems, massive computation clusters, serverless infrastructures, reusable packages, dependencies & transitive dependencies, millions of line of code and no time to waste waiting around for a builds.
