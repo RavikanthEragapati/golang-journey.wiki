@@ -12,3 +12,6 @@ Every learning/investigation starts by asking the 5 W's
 4. Who built Go lang? __short answer:__ Robert Griesemer, Rob Pike, Ken Thompson
 5. Why was Go lang even built? __short answer:__ Sorry this requires a long answer-this is exactly what we are going to learn.
 
+
+__Ken Thompson__ - is a winner of many awards including the most prestigious awards like Turing Award and Computer Pioneer Award. He is the invented the [B programming language](https://en.wikipedia.org/wiki/B_(programming_language)), from which came the [C language](https://en.wikipedia.org/wiki/C_(programming_language)) which is back bone to almost all the programming languages and operating systems. 
+
