@@ -4,13 +4,11 @@
 
 This will be my personal journal about my journey as a java engineer learning go lang and asking all sorts of questions along the way comparing Java and other programming languages to go lang features.
 
-## What is Go (or) go lang ?
+Every learning/investigation starts by asking the 5 W's
 
+1. What is Go lang? __short answer:__ An another Go programming language like C++, java, python.
+2. When was Go lang? __short answer:__ The Go programming language was conceived in late 2007.
+3. Where was Go lang built? __short answer:__ Google 
+4. Who built Go lang? __short answer:__ Robert Griesemer, Rob Pike, Ken Thompson
+5. Why was Go lang even built? __short answer:__ Sorry this requires a long answer-this is exactly what we are going to learn.
 
-## Why was Go lang even built when we have many other modern programming languages we could have choose from ?
-
-
-## What problems does it solve compared to other programming languages ?
-
-
-## What are the Ten Commandments of Go lang religion ?
